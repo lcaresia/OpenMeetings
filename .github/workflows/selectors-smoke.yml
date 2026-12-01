@@ -41,7 +41,7 @@ jobs:
         run: pnpm --filter @open-meetings/bot smoke | tee smoke.json
       - name: Open an issue when selectors break
         if: failure() && env.OM_SMOKE_MEET_URL != ''
-        uses: actions/github-script@v7
+        uses: actions/github-script@v9
         with:
           script: |
             const title = "Meet selectors smoke test failed";
