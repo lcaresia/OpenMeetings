@@ -20,7 +20,7 @@
     "check": "pnpm lint && pnpm typecheck && pnpm test"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.8",
+    "@biomejs/biome": "2.6.9",
     "@open-meetings/config": "workspace:*",
     "@open-meetings/core": "workspace:*",
     "@open-meetings/engines": "workspace:*",
