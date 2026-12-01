@@ -24,7 +24,7 @@ jobs:
         run: echo "OM_SMOKE_MEET_URL is not set; nothing to check."
       - uses: actions/checkout@v4
         if: env.OM_SMOKE_MEET_URL != ''
-      - uses: pnpm/action-setup@v4
+      - uses: pnpm/action-setup@v6
         if: env.OM_SMOKE_MEET_URL != ''
       - uses: actions/setup-node@v4
         if: env.OM_SMOKE_MEET_URL != ''
