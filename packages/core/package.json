@@ -8,7 +8,7 @@
     "./testing": "./src/testing/index.ts"
   },
   "dependencies": {
-    "fast-json-patch": "^3.1.1",
+    "fast-json-patch": "^3.1.2",
     "pino": "^10.0.0",
     "zod": "^4.6.0"
   }
