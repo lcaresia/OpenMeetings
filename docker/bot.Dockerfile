@@ -21,7 +21,7 @@ RUN mkdir -p /out && cp -r apps/bot/dist /out/dist \
   && node docker/prune-package.mjs apps/bot/package.json /out/package.json
 
 # The official image ships Chromium and its system libraries for this exact Playwright version.
-FROM mcr.microsoft.com/playwright:v1.65.1-noble
+FROM mcr.microsoft.com/playwright:v1.66.1-noble
 WORKDIR /app
 COPY --from=build /out/package.json ./
 RUN PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD=1 npm install --omit=dev --no-audit --no-fund && npm cache clean --force
